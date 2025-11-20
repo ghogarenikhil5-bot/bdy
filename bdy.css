@@ -1,0 +1,41 @@
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: url('https://wallpaperaccess.com/full/866354.jpg') no-repeat center/cover;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Main Box */
+#main {
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+/* Glowing Quote */
+#quote {
+    font-size: 30px;
+    font-weight: 600;
+    color: #ffddaa;  
+    text-shadow: 0 0 10px #ff9b50, 0 0 20px #ff7b00;
+    margin-bottom: 25px;
+}
+
+/* Countdown container */
+#countdown-container h2 {
+    color: #ffe1c6;
+    text-shadow: 0 0 10px #ff8c42;
+    margin-bottom: 10px;
+}
+
+#countdown {
+    font-size: 32px;
+    font-weight: bold;
+    color: #fff2e8;
+    text-shadow: 0 0 10px #ff7b00;
+}
